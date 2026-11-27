@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "KnownAsHesam" }],
   openGraph: {
-    title: "KnownAsHesam — AI Builder & Vibe Coder & Creator",
+    title: "KnownAsHesam — AI Product Builder",
     description:
       "Building with AI, sharing the process…. Live projects, vibe coded with AI.",
     images: ["/images/banner.png"],
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "KnownAsHesam — AI Builder & Vibe Coder & Creator",
+    title: "KnownAsHesam — AI Product Builder",
     description:
       "Building with AI, sharing the process…. Live projects, vibe coded with AI.",
     images: ["/images/banner.png"],
