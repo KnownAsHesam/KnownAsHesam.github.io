@@ -13,7 +13,7 @@ import "./globals.css";
      mono   → Geist Mono    (meta text)                                */
 export const metadata: Metadata = {
   metadataBase: new URL("https://knownashesam.github.io/"),
-  title: "KnownAsHesam — AI Builder & Vibe Coder & Creator",
+  title: "KnownAsHesam — AI Product Builder",
   description:
     "AI Builder & Vibe Coder & Creator 🕊️ Building with AI, sharing the process…. Live projects, vibe coding and open-source experiments — no servers, no databases, just vibes.",
   keywords: [
